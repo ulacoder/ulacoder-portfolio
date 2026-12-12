@@ -151,9 +151,9 @@ export const projects: Project[] = [
 ];
 
 export const stack: { group: T; items: string[] }[] = [
-  { group: { en: "Hardware", ru: "Железо" }, items: ["Raspberry Pi", "Arduino", "Stepper motors", "ULN2003", "Cameras", "G-code"] },
-  { group: { en: "AI / Vision", ru: "AI / Зрение" }, items: ["Python", "PyTorch", "TensorFlow", "OpenCV", "MediaPipe", "Gemini API"] },
-  { group: { en: "Web", ru: "Веб" }, items: ["TypeScript", "Next.js", "React", "Tailwind", "FastAPI", "PostgreSQL"] },
+  { group: { en: "AI / Vision", ru: "AI / Зрение" }, items: ["Python", "PyTorch", "TensorFlow", "OpenCV", "MediaPipe"] },
+  { group: { en: "Web", ru: "Веб" }, items: ["TypeScript", "React.js", "Next.js", "FastAPI", "PostgreSQL"] },
+  { group: { en: "Hardware", ru: "Железо" }, items: ["Raspberry Pi", "Arduino"] },
 ];
 
 export const work: { title: T; meta: T; points: T[] }[] = [
