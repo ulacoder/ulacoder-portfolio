@@ -68,13 +68,16 @@ export const numbers: { value: string | T; label: T }[] = [
 ];
 
 export const awards: T[] = [
+  { en: "IT Fest 2026 Startup Battle, 1st of 370 + KBTU full grant", ru: "IT Fest 2026 Startup Battle, 1 место из 370 + полный грант КБТУ" },
+  { en: "NIS Startup Incubator Demo Day 2026, 1st", ru: "NIS Startup Incubator Demo Day 2026, 1 место" },
+  { en: "NextGen Business Challenge 2026 (international), 1st", ru: "NextGen Business Challenge 2026 (международный), 1 место" },
+  { en: "The Gale Review, essay selected for publication", ru: "The Gale Review, эссе отобрано для публикации" },
   { en: "Aqmola Power 2026, 1st", ru: "Aqmola Power 2026, 1 место" },
   { en: "Future Minds Hackathon 2026, 1st", ru: "Future Minds Hackathon 2026, 1 место" },
   { en: "Jas Aqmola, «Zamannan ozgan» winner", ru: "Jas Aqmola, победа в номинации «Заманнан озған»" },
   { en: "National Founder Cup Astana, 4th", ru: "National Founder Cup Astana, 4 место" },
-  { en: "StartUp Orda by Astana Hub", ru: "StartUp Orda by Astana Hub" },
-  { en: "WRO 2026 Regional, 2nd", ru: "WRO 2026, регион, 2 место" },
-  { en: "WRO 2025, 3rd", ru: "WRO 2025, 3 место" },
+  { en: "StartUp Orda (Aqmola Hub), graduated", ru: "StartUp Orda (Aqmola Hub), выпускник" },
+  { en: "WRO Regional: 3rd 2025, 2nd 2026", ru: "WRO, регион: 3 место 2025, 2 место 2026" },
 ];
 
 // Paragraphs. **bold** is highlighted.
@@ -82,18 +85,26 @@ export const story: Record<Lang, string[]> = {
   en: [
     "Lived in the village of **Ainakol** until I was six, then moved to **Astana**. Now I study at **NIS Kokshetau** and live in the dorm.",
     "Started with **robotics**: Arduino, sensors, motors. Then I got pulled into **software and AI**. Placed at **WRO** two years in a row, then came hackathons and startup competitions.",
-    "These days most of my time goes into **Veya**.",
+    "These days most of my time goes into **Veya**. In December we won the **IT Fest 2026 Startup Battle** (370 startups) and **NIS Startup Incubator Demo Day**, and in November I talked about Veya live on **Jibek Joly** TV.",
   ],
   ru: [
     "До шести лет жил в селе **Айнаколь**, потом переехали в **Астану**. Сейчас учусь в **НИШ Кокшетау** и живу в общаге.",
     "Начинал с **робототехники**: Arduino, датчики, моторы. Потом затянуло в **софт и AI**. Два года подряд брал призовые на **WRO**, потом пошли хакатоны и стартап-конкурсы.",
-    "Сейчас почти всё время уходит на **Veya**.",
+    "Сейчас почти всё время уходит на **Veya**. В декабре мы выиграли **IT Fest 2026 Startup Battle** (370 стартапов) и **NIS Startup Incubator Demo Day**, а в ноябре я рассказывал о Veya в прямом эфире **Jibek Joly**.",
   ],
 };
 
 export type Project = { name: string; desc: T; href?: string; live?: boolean; tag?: T };
 
 export const projects: Project[] = [
+  {
+    name: "Nazar",
+    tag: { en: "1st place", ru: "1 место" },
+    desc: {
+      en: "Smart system for monitoring the learning process. Won the international NextGen Business Challenge 2026.",
+      ru: "Умная система мониторинга учебного процесса. Победа на международном NextGen Business Challenge 2026.",
+    },
+  },
   {
     name: "KozbenSal",
     href: "https://github.com/ulacoder/KozbenSal",
@@ -168,24 +179,26 @@ export const work: { title: T; meta: T; points: T[] }[] = [
 export const veya = {
   href: "https://veyaai.vercel.app",
   pitch: {
-    en: "A $80 attachment turns an iPhone into a retinal camera. Our model flags **retinopathy, glaucoma and cataract** in ~15 seconds, so clinics without an ophthalmologist or a $15K+ fundus camera can still screen patients. The doctor makes the final call.",
-    ru: "Насадка за $80 превращает iPhone в камеру для сетчатки. Наша модель за ~15 секунд находит риск **ретинопатии, глаукомы и катаракты**, и клиники без офтальмолога и фундус-камеры за $15K+ тоже могут проводить скрининг. Финальное решение за врачом.",
+    en: "An $80 attachment turns a smartphone into a retinal camera. Our model flags **retinopathy, glaucoma and cataract** in ~15 seconds, so clinics without an ophthalmologist or a $15K+ fundus camera can still screen patients. The doctor makes the final call.",
+    ru: "Насадка за $80 превращает смартфон в камеру для сетчатки. Наша модель за ~15 секунд находит риск **ретинопатии, глаукомы и катаракты**, и клиники без офтальмолога и фундус-камеры за $15K+ тоже могут проводить скрининг. Финальное решение за врачом.",
   } as T,
   stats: [
-    { value: "87%", label: { en: "Test accuracy", ru: "Точность на тесте" } },
-    { value: "12,000", label: { en: "Fundus images", ru: "Снимков глазного дна" } },
+    { value: "236K", label: { en: "Fundus images in the dataset", ru: "Снимков глазного дна в датасете" } },
+    { value: "3", label: { en: "Diseases in one scan", ru: "Болезни за один снимок" } },
     { value: "$80", label: { en: "Build cost", ru: "Себестоимость" } },
     { value: { en: "~15 s", ru: "~15 сек" }, label: { en: "Per screening", ru: "На один скрининг" } },
   ] as { value: string | T; label: T }[],
   progress: [
     { status: "done", when: "Q3 2026", text: { en: "MVP, v0.4 attachment, doctor interviews", ru: "MVP, насадка v0.4, интервью с врачами" } },
     { status: "done", when: "09.2026", text: { en: "Prototype validation and testing", ru: "Валидация и тестирование прототипа" } },
-    { status: "now", when: "Q4 2026", text: { en: "Ophthalmologist review, private clinic pilots in Akmola", ru: "Проверка офтальмологом, пилоты в частных клиниках Акмолы" } },
-    { status: "next", when: "Q1 2027", text: { en: "First paid contracts", ru: "Первые платные контракты" } },
+    { status: "done", when: "12.2026", text: { en: "AI retrained on 236K images and checked on data from other clinics", ru: "ИИ переобучен на 236 тыс. снимков и проверен на данных чужих клиник" } },
+    { status: "done", when: "12.2026", text: { en: "1st at IT Fest Startup Battle and NIS Demo Day", ru: "1 место на IT Fest Startup Battle и NIS Demo Day" } },
+    { status: "now", when: "Q4 2026", text: { en: "Clinic pilots in Akmola, talks with the Ministry of Health", ru: "Пилоты в клиниках Акмолы, переговоры с Минздравом" } },
+    { status: "next", when: "Q1 2027", text: { en: "First paid contracts, start of medical certification", ru: "Первые платные контракты, старт медсертификации" } },
     { status: "next", when: "Q4 2027", text: { en: "20 private clinics across Kazakhstan", ru: "20 частных клиник по Казахстану" } },
   ] as { status: "done" | "now" | "next"; when: string; text: T }[],
   meta: {
-    en: "Incubated by StartUp Orda (Astana Hub) and NIS Incubator · Team: Ulagat Nurtas (software, AI), Abilmansur Tolendi (optics)",
-    ru: "Инкубация: StartUp Orda (Astana Hub) и NIS Incubator · Команда: Улагат Нуртас (софт, AI), Абилмансур Толенди (оптика)",
+    en: "Graduated StartUp Orda (Aqmola Hub) and NIS Startup Incubator · Team: Ulagat Nurtas (software, AI), Abilmansur Tolendi (adapter)",
+    ru: "Прошли StartUp Orda (Aqmola Hub) и NIS Startup Incubator · Команда: Улагат Нуртас (софт, AI), Абильмансур Толенди (адаптер)",
   } as T,
 };
