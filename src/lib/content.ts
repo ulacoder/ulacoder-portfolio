@@ -68,7 +68,7 @@ export const numbers: { value: string | T; label: T }[] = [
 ];
 
 export const awards: T[] = [
-  { en: "IT Fest 2026 Startup Battle, 1st of 370 + KBTU full grant", ru: "IT Fest 2026 Startup Battle, 1 место из 370 + полный грант КБТУ" },
+  { en: "IT Fest 2026 Startup Battle, 1st of 370, 300,000 ₸ + KBTU full grant", ru: "IT Fest 2026 Startup Battle, 1 место из 370, 300 000 ₸ + полный грант КБТУ" },
   { en: "NIS Startup Incubator Demo Day 2026, 1st, 700,000 ₸", ru: "NIS Startup Incubator Demo Day 2026, 1 место, 700 000 ₸" },
   { en: "NextGen Business Challenge 2026 (international), 1st", ru: "NextGen Business Challenge 2026 (международный), 1 место" },
   { en: "The Gale Review, essay selected for publication", ru: "The Gale Review, эссе отобрано для публикации" },
