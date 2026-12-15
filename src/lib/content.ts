@@ -61,20 +61,20 @@ export const numbers: { value: string | T; label: T }[] = [
   { value: "16", label: { en: "Years old, Kokshetau", ru: "Лет, Кокшетау" } },
   { value: { en: "since 4", ru: "с 4 лет" }, label: { en: "Playing football", ru: "Играю в футбол" } },
   {
-    value: { en: "675K ₸", ru: "675 тыс ₸" },
-    label: { en: "Earned from a project in one school term", ru: "Заработал на проекте за одну учебную четверть" },
+    value: { en: "1,750K ₸", ru: "1 750 тыс ₸" },
+    label: { en: "Prize money won with Veya in 3 months", ru: "Призовых выиграли с Veya за 3 месяца" },
   },
   { value: "$600", label: { en: "Earned freelancing", ru: "Заработал на фрилансе" } },
 ];
 
 export const awards: T[] = [
   { en: "IT Fest 2026 Startup Battle, 1st of 370 + KBTU full grant", ru: "IT Fest 2026 Startup Battle, 1 место из 370 + полный грант КБТУ" },
-  { en: "NIS Startup Incubator Demo Day 2026, 1st", ru: "NIS Startup Incubator Demo Day 2026, 1 место" },
+  { en: "NIS Startup Incubator Demo Day 2026, 1st, 700,000 ₸", ru: "NIS Startup Incubator Demo Day 2026, 1 место, 700 000 ₸" },
   { en: "NextGen Business Challenge 2026 (international), 1st", ru: "NextGen Business Challenge 2026 (международный), 1 место" },
   { en: "The Gale Review, essay selected for publication", ru: "The Gale Review, эссе отобрано для публикации" },
-  { en: "Aqmola Power 2026, 1st", ru: "Aqmola Power 2026, 1 место" },
+  { en: "Aqmola Power 2026, 1st, 250,000 ₸", ru: "Aqmola Power 2026, 1 место, 250 000 ₸" },
   { en: "Future Minds Hackathon 2026, 1st", ru: "Future Minds Hackathon 2026, 1 место" },
-  { en: "Jas Aqmola, «Zamannan ozgan» winner", ru: "Jas Aqmola, победа в номинации «Заманнан озған»" },
+  { en: "Jas Aqmola, «Zamannan ozgan» winner, 500,000 ₸", ru: "Jas Aqmola, победа в номинации «Заманнан озған», 500 000 ₸" },
   { en: "National Founder Cup Astana, 4th", ru: "National Founder Cup Astana, 4 место" },
   { en: "StartUp Orda (Aqmola Hub), graduated", ru: "StartUp Orda (Aqmola Hub), выпускник" },
   { en: "WRO Regional: 3rd 2025, 2nd 2026", ru: "WRO, регион: 3 место 2025, 2 место 2026" },
@@ -193,6 +193,7 @@ export const veya = {
     { status: "done", when: "09.2026", text: { en: "Prototype validation and testing", ru: "Валидация и тестирование прототипа" } },
     { status: "done", when: "12.2026", text: { en: "AI retrained on 236K images and checked on data from other clinics", ru: "ИИ переобучен на 236 тыс. снимков и проверен на данных чужих клиник" } },
     { status: "done", when: "12.2026", text: { en: "1st at IT Fest Startup Battle and NIS Demo Day", ru: "1 место на IT Fest Startup Battle и NIS Demo Day" } },
+    { status: "done", when: "12.2026", text: { en: "Software copyright registered with Kazpatent", ru: "Авторское право на ПО зарегистрировано в Казпатенте" } },
     { status: "now", when: "Q4 2026", text: { en: "Clinic pilots in Akmola, talks with the Ministry of Health", ru: "Пилоты в клиниках Акмолы, переговоры с Минздравом" } },
     { status: "next", when: "Q1 2027", text: { en: "First paid contracts, start of medical certification", ru: "Первые платные контракты, старт медсертификации" } },
     { status: "next", when: "Q4 2027", text: { en: "20 private clinics across Kazakhstan", ru: "20 частных клиник по Казахстану" } },
