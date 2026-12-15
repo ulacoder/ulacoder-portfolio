@@ -61,7 +61,7 @@ export const numbers: { value: string | T; label: T }[] = [
   { value: "16", label: { en: "Years old, Kokshetau", ru: "Лет, Кокшетау" } },
   { value: { en: "since 4", ru: "с 4 лет" }, label: { en: "Playing football", ru: "Играю в футбол" } },
   {
-    value: { en: "1,750K ₸", ru: "1 750 тыс ₸" },
+    value: { en: "1.75M ₸", ru: "1,75 млн ₸" },
     label: { en: "Prize money won with Veya in 3 months", ru: "Призовых выиграли с Veya за 3 месяца" },
   },
   { value: "$600", label: { en: "Earned freelancing", ru: "Заработал на фрилансе" } },

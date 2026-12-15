@@ -94,7 +94,11 @@ function parse(v: string) {
   const n = parseFloat(m[2].replace(/[,\s ]/g, ""));
   if (isNaN(n)) return null;
   const num = m[2].trimEnd();
-  return { prefix: m[1], n, suffix: m[2].slice(num.length) + m[3], grouped: /[,\s ]/.test(num) };
+  const suffix = m[2].slice(num.length) + m[3];
+  // "1.75" or "1,75": a decimal number, keep its separator and digits
+  const dec = num.match(/^(\d+)([.,])(\d{1,2})$/);
+  if (dec) return { prefix: m[1], n: parseFloat(dec[1] + "." + dec[3]), suffix, grouped: false, decimals: dec[3].length, sep: dec[2] };
+  return { prefix: m[1], n, suffix: m[2].slice(num.length) + m[3], decimals: 0, sep: ".", grouped: /[,\s ]/.test(num) };
 }
 
 /** Number that counts up from 0 when it scrolls into view, then a shimmer runs across it. */
@@ -125,7 +129,8 @@ export function CountUp({ value, label, delay = 0 }: { value: string; label: str
         ease: "easeOut",
         onUpdate: (x) => {
           const r = Math.round(x);
-          setShown(p.prefix + (p.grouped ? r.toLocaleString("en-US") : String(r)) + p.suffix);
+          const body = p.decimals ? x.toFixed(p.decimals).replace(".", p.sep) : p.grouped ? r.toLocaleString("en-US") : String(r);
+          setShown(p.prefix + body + p.suffix);
         },
         onComplete: () => {
           setShown(value);
